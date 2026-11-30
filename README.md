@@ -1,5 +1,13 @@
 # Legal Clause Similarity — BiLSTM & Attention Siamese Networks
 
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logoColor=white&logo=python)](https://www.python.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logoColor=white&logo=tensorflow)](https://www.tensorflow.org/)
+[![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logoColor=white&logo=keras)](https://keras.io/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logoColor=white&logo=scikitlearn)](https://scikit-learn.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logoColor=white&logo=numpy)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logoColor=white&logo=pandas)](https://pandas.pydata.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white)](https://matplotlib.org/)
+
 Deep learning project for detecting **semantic similarity between legal contract clauses**. Two Siamese encoder architectures — a plain **BiLSTM** and a **BiLSTM + Attention** variant — are trained and compared on the [Legal Clause Dataset](https://www.kaggle.com/datasets/bahushruth/legalclausedataset), a corpus of 150K+ clauses spanning 395 legal categories.
 
 ## How It Works
